@@ -1,0 +1,28 @@
+# Dependencies & local runtimes
+node_modules/
+.agents/skills/short-editing/.runtime/
+.agents/skills/short-editing/engine/node_modules/
+.agents/skills/short-editing/assets/music/*.mp3
+.agents/skills/short-editing/assets/icons/*.png
+
+# Secrets & personal creator files
+.env
+video-agent/.env
+video-agent/voice.md
+video-agent/.tmp/
+video-agent/takes/*
+!video-agent/takes/.gitkeep
+video-agent/edits/*
+!video-agent/edits/.gitkeep
+video-agent/broll/*
+!video-agent/broll/.gitkeep
+video-agent/scripts/*
+!video-agent/scripts/.gitkeep
+
+# Media & OS files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.DS_Store
+Thumbs.db

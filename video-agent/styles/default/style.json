@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "name": "fasoflow-orange",
+  "colors": {
+    "paper": "#ECEAE2",
+    "sheet": "#FCFBF8",
+    "ink": "#14161B",
+    "accent": "#F0640A",
+    "onAccent": "#FFFFFF"
+  },
+  "paper": {
+    "grain": 1,
+    "tooth": 0.4,
+    "depth": 1.35,
+    "logos": "flat"
+  },
+  "font": {
+    "family": "system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif"
+  },
+  "display": {
+    "font": "system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif",
+    "weight": 800,
+    "text": "system-ui, -apple-system, Segoe UI, Helvetica Neue, Arial, sans-serif",
+    "title": "ink2",
+    "flat": true
+  },
+  "captions": {
+    "style": "band",
+    "font": "JetBrains Mono",
+    "weight": 800,
+    "size": 58,
+    "maxWords": 3,
+    "upper": true,
+    "bg": "#111111",
+    "color": "#FFFFFF",
+    "hi": "#FF8A3D",
+    "radius": 0.2,
+    "shadow": true,
+    "tracking": -0.02,
+    "straddle": true,
+    "paperY": 1600
+  },
+  "layout": {
+    "frame": {
+      "bleed": true,
+      "r": 0,
+      "border": 0
+    },
+    "seam": 1260
+  },
+  "cuts": "hard",
+  "pace": {
+    "speed": 1.15,
+    "tighten": {
+      "sentence": 0.08,
+      "comma": 0.05,
+      "word": 0.03,
+      "lead": 0.03,
+      "tail": 0.8
+    }
+  },
+  "grade": true,
+  "music": {
+    "bpm": 96,
+    "drive": false
+  },
+  "mix": {
+    "music": -29,
+    "sfx": -29.5,
+    "duck": 0.5,
+    "ceil": -1.8
+  },
+  "sfx": {
+    "swish": 0,
+    "accents": 0
+  },
+  "creator": {
+    "lang": "fr",
+    "name": "L'Ingénieur Damso",
+    "brand": "FasoFlow",
+    "site": "fasoflow-ressources.ingenieurdamso.workers.dev"
+  },
+  "notes": [
+    "Split bord à bord (seam 1260 si cadré large, ou seam 1120 + cam.splitZoom 1.0 sur rush smartphone proche pour garder 100% de la tête + marge + cou visibles).",
+    "Hook visuel immédiat dès la frame 0 (plein papier 1920 ou split actif), coupes franches uniquement (1 changement de vue/tableau toutes les 5-12 s).",
+    "Alterner split (65-75%), plein écran papier 1920 (15-25% : hook, gros chiffres/graphiques, multi-fenêtres, CTA) et plein écran caméra 0 (1-2 moments de 3-6 s avec sous-titres sous le menton).",
+    "Composants HTML interactifs avec ovales/soulignements dessinés à la main, chiffres barrés, courbes et fenêtres macOS empilées.",
+    "1 glitch RGB + assets/sfx/zhhh.mp3 en sortie de hook, zéro whoosh/clic de mouvement, lit musical calme ~96 BPM à -20 dB sous la voix (mix.music -29, ceil -1.8)."
+  ]
+}
